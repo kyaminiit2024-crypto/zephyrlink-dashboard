@@ -13,7 +13,7 @@ import altair as alt
 import pandas as pd
 import streamlit as st
 
-DATA = Path(__file__).parent / 'data'
+DATA = Path(__file__).parent
 st.set_page_config(page_title='Zephyrlink Fibre dashboard', layout='wide')
 
 
